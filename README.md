@@ -7,9 +7,10 @@
 - [动手学Agent：Agent设计模式(2)——构建有效Agent的7种模型](https://mp.weixin.qq.com/s/2qjpfLjTDcDcDFNS06ihzQ)
 - [动手学Agent：工具使用(1)——构建数据分析ChatBI MCP Server](https://mp.weixin.qq.com/s/UMXgO9SnJEngN4Sn-JUqkA)
 - [动手学Agent：工具使用(2)工具使用基础&强制模型选择特定工具](https://mp.weixin.qq.com/s/HYIL0eauR16odoSlITA4kA?click_id=39)
-- [动手学Agent：综合实战(1)——使用ChatBI MCP Server构建数据洞察助手](https://mp.weixin.qq.com/s/8yon70AjHgJYbyuAMoJUBg)
+- [动手学Agent：工具使用(3)流式工具调用](https://mp.weixin.qq.com/s/jFzUqvh36z-p_ZRJrM9-7A)
+- [动手学Agent：工具使用(4)在不支持工具调用的模型上进行工具调用](https://mp.weixin.qq.com/s/WPOXv1mzNHDI9a5lSTLUZQ)
+- [动手学Agent：综合实战(1)使用ChatBI MCP Server构建数据洞察助手](https://mp.weixin.qq.com/s/8yon70AjHgJYbyuAMoJUBg)
 - [动手学Agent：评估(1)什么样的问题能难住GPT-5这样的“博士 ”](https://mp.weixin.qq.com/s/wmPiW8QU6jkBdUEqYaoVCw)
-
 
 # 公众号
 
