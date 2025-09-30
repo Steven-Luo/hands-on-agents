@@ -15,6 +15,7 @@
 - [动手学Agent：工具使用(2)工具使用基础&强制模型选择特定工具](https://mp.weixin.qq.com/s/HYIL0eauR16odoSlITA4kA?click_id=39)
 - [动手学Agent：工具使用(3)流式工具调用](https://mp.weixin.qq.com/s/jFzUqvh36z-p_ZRJrM9-7A)
 - [动手学Agent：工具使用(4)在不支持工具调用的模型上进行工具调用](https://mp.weixin.qq.com/s/WPOXv1mzNHDI9a5lSTLUZQ)
+- [动手学Agent：工具使用(4)MCP工具调用](https://mp.weixin.qq.com/s/xeTnbgzJlTfkIBl8Iyxqtw)
 
 **综合实战**
 
